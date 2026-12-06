@@ -1,0 +1,3 @@
+order_id,customer_name,part_number,quantity,unit_price,status
+1001,Acme Aerospace,PN-402,15,120.5,SHIPPED
+1005,Vanguard Labs,PN-215,20,75.25,COMPLETED

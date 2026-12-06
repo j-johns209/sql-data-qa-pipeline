@@ -1,0 +1,5 @@
+order_id,customer_name,part_number,quantity,unit_price,status,failure_reason
+1002,,PN-108,5,45.0,PENDING,Missing required field
+1003,Titan Defense,PN-402,-3,120.5,SHIPPED,Duplicate order_id; Invalid quantity or unit_price
+1003,Titan Defense,PN-402,10,120.5,SHIPPED,Duplicate order_id
+1004,Apex Robotics,PN-900,8,310.0,UNKNOWN_CODE,Invalid status code ({status})

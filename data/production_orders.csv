@@ -1,0 +1,7 @@
+order_id,customer_name,part_number,quantity,unit_price,status
+1001,Acme Aerospace,PN-402,15,120.50,SHIPPED
+1002,,PN-108,5,45.00,PENDING
+1003,Titan Defense,PN-402,-3,120.50,SHIPPED
+1003,Titan Defense,PN-402,10,120.50,SHIPPED
+1004,Apex Robotics,PN-900,8,310.00,UNKNOWN_CODE
+1005,Vanguard Labs,PN-215,20,75.25,COMPLETED

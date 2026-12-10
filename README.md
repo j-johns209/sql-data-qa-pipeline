@@ -28,7 +28,7 @@ sql-data-qa-pipeline/
 ## How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/j-johns209/sql-data-qa-pipeline
    cd sql-data-qa-pipeline
    ```
 2. Run the automated QA test suite (flags planted compliance defects):
